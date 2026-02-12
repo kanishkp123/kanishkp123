@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on :- a finance management application<br>👯 I’m looking to collaborate on :- AI based models and project<br>🌱 I’m currently learning :- python and MERN stack <br>
+🔭 I’m currently working on :- MongoDB query runner<br>👯 I’m looking to collaborate on :- AI based models and project<br>🌱 I’m currently learning :- python and MERN stack <br>
 
 
 ## 🌐 Socials:
